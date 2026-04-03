@@ -7,6 +7,7 @@ import { Search, MapPin, Star, Shield, Clock, ChevronRight, Wrench, Zap, Hammer 
 import { TRADE_CATEGORIES, TRADIES } from "@/lib/data";
 import TradieCard from "@/components/TradieCard";
 import StarRating from "@/components/StarRating";
+import ProjectShowcase from "@/components/ProjectShowcase";
 
 const HOW_IT_WORKS = [
   {
@@ -206,6 +207,9 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* Project Showcase */}
+      <ProjectShowcase />
 
       {/* Testimonials */}
       <section className="py-16 bg-gray-50">
