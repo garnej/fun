@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useState } from "react";
-import { Menu, X, HardHat } from "lucide-react";
+import { Menu, X, HardHat, Sparkles } from "lucide-react";
 
 export default function Navbar() {
   const [open, setOpen] = useState(false);
@@ -23,16 +23,19 @@ export default function Navbar() {
             <Link href="/tradies?trade=plumber" className="hover:text-orange-600 transition-colors">Plumbers</Link>
             <Link href="/tradies?trade=electrician" className="hover:text-orange-600 transition-colors">Electricians</Link>
             <Link href="/tradies?trade=builder" className="hover:text-orange-600 transition-colors">Builders</Link>
-            <Link href="/tradies" className="hover:text-orange-600 transition-colors">More Trades</Link>
+            <Link href="/kitchen-match" className="flex items-center gap-1 text-orange-600 font-semibold hover:text-orange-700 transition-colors">
+              <Sparkles className="w-4 h-4" />
+              Kitchen Match
+            </Link>
           </nav>
 
           {/* Desktop CTA */}
           <div className="hidden md:flex items-center gap-3">
             <Link
-              href="/tradies"
+              href="/business/kitchen-upload"
               className="text-sm font-medium text-gray-600 hover:text-orange-600 transition-colors"
             >
-              Log In
+              List your kitchen
             </Link>
             <Link
               href="/tradies"
@@ -59,6 +62,11 @@ export default function Navbar() {
           <Link href="/tradies?trade=plumber" className="block text-sm font-medium text-gray-700 hover:text-orange-600" onClick={() => setOpen(false)}>Plumbers</Link>
           <Link href="/tradies?trade=electrician" className="block text-sm font-medium text-gray-700 hover:text-orange-600" onClick={() => setOpen(false)}>Electricians</Link>
           <Link href="/tradies?trade=builder" className="block text-sm font-medium text-gray-700 hover:text-orange-600" onClick={() => setOpen(false)}>Builders</Link>
+          <Link href="/kitchen-match" className="flex items-center gap-1 text-sm font-semibold text-orange-600 hover:text-orange-700" onClick={() => setOpen(false)}>
+            <Sparkles className="w-4 h-4" />
+            Kitchen Match
+          </Link>
+          <Link href="/business/kitchen-upload" className="block text-sm font-medium text-gray-700 hover:text-orange-600" onClick={() => setOpen(false)}>List your kitchen</Link>
           <Link
             href="/tradies"
             className="block w-full text-center bg-orange-600 hover:bg-orange-700 text-white text-sm font-semibold px-4 py-2 rounded-full transition-colors mt-2"
